@@ -22,5 +22,4 @@ Welcome to the hs-findbugs wiki!
 
 * **HS_ACTION_INVOKE_DAO**:在Controller中不可以直接调用Dao.*Controller调用了Dao方法,破坏了代码结构.应该通过对应Service方法进行调用.*
 
-* ****:
-* ****:
+* **HS_UNUSED_METHOD**:未使用到的方法.*建议删除此方法.*
