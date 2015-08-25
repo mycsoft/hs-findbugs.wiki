@@ -6,3 +6,14 @@ Welcome to the hs-findbugs wiki!
 * **HS_SYSTEM_OUT_PRINT**:在代码中使用了System.out.println. 在代码中使用了System.out.println.应当使用日志方式.如log.info("......")
 * **HS_EXCEPTION_PRINT**: 在代码中将异常直接输出.代码中将异常直接输出.
 如`ex.printStackTrace().`应当使用日志方式.如`log.warning("......",ex)`.
+
+* **HS_PRJACC_UNSUMMED**:使用项目台帐时,未正确触发汇总.
+代码中如调用到创建项目台帐的方法.
+           应当在其后调用相应的汇总方法.`PrjAccService.sumPrjAcc();`
+* **HS_MORE_RETURN**:方法中使用了了过多的return.*一个方法中尽量只使用一个返回语句.*
+* ****:
+* ****:
+* ****:
+* ****:
+* ****:
+* ****:
