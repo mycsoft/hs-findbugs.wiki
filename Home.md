@@ -11,9 +11,16 @@ Welcome to the hs-findbugs wiki!
 代码中如调用到创建项目台帐的方法.
            应当在其后调用相应的汇总方法.`PrjAccService.sumPrjAcc();`
 * **HS_MORE_RETURN**:方法中使用了了过多的return.*一个方法中尽量只使用一个返回语句.*
-* ****:
-* ****:
-* ****:
-* ****:
+* **HS_ERROR_EXCEPTION**:异常使用错误.
+> 方法中只能在Service与Action中抛出异常.且只能抛出指定的系统内的异常.
+> 如:
+> `throw new ServiceException(GlobalExceptions.NAME_EXIST,new Object[]{"基础数据分类"})';
+
+* **HS_MORE_LOOP**:代码中循环嵌套不可以超过3层.*代码中循环嵌套不可以超过3层.这对代码的可读性,与程序的性能都有很大的影响.*
+
+* **HS_LOOP_SQL**:在循环中调用数据库连接,严重影响性能.
+
+* **HS_ACTION_INVOKE_DAO**:在Controller中不可以直接调用Dao.*Controller调用了Dao方法,破坏了代码结构.应该通过对应Service方法进行调用.*
+
 * ****:
 * ****:
