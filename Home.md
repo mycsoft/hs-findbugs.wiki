@@ -27,7 +27,7 @@ Welcome to the hs-findbugs wiki!
 
 * **HS_LOOP_SQL**:在循环中调用数据库连接,**严重影响性能**.
 
-* **HS_ACTION_INVOKE_DAO**:在Controller中不可以直接调用Dao.
-> Controller调用了Dao方法,破坏了代码结构.应该通过对应Service方法进行调用.
+* **HS_ILLEGAL_CALL_DAO**: 非法的Dao调用.
+> 非法调用了Dao方法,破坏了代码结构.应该通过对应Service方法进行调用.
 
 * **HS_UNUSED_METHOD**:未使用到的方法.*建议删除此方法.*
